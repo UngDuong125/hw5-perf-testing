@@ -1,0 +1,1 @@
+Test plans must be named 23120034_{Load|Stress|Spike}_20261130.jmx
