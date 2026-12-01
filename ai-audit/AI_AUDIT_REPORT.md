@@ -57,4 +57,31 @@ Verbatim prompts are in Vietnamese. "Human review" lists what the student still 
 ## Findings log (student fills while reviewing)
 | # | Plan / file | What the AI got wrong or missed | Why (prompt quality / model limitation / endpoint trait) | Fix applied |
 |---|---|---|---|---|
-| 1 | | | | |
+| 1–6 | see `REPORT.md` section 4 | | | |
+
+---
+
+## Interactions 5+ (session of 2026-12-01)
+
+> The Stress/Spike plan generation (`tools_gen_plans.py`), the run scripts and the four test runs were done in an earlier Claude Code session whose prompts are **not in this log**. **TODO (student):** copy those prompts and outputs from the Claude Code history of that session (id starts `a5a95b47`). Times are not recorded by the tool; fill them in from the history.
+
+## Interaction 5 – Check what is missing
+- **Model**: Claude Sonnet 5.5 (Claude Code, VS Code extension) · **Date**: 2026-12-01
+- **Prompt**: > hãy kiểm tra các tác vụ còn thiếu
+- **AI output (summary)**: compared the assignment PDF with the repo; listed missing items (report text, Task 2, Task 3, critique, audit gaps, hardware screenshot, videos, GitHub Issues, commit split).
+- **Human review**: TODO – student to confirm the list.
+
+## Interaction 6 – Write report, CI proposal, critique, AI analysis, commits, demo script
+- **Model**: Claude Sonnet 5.5 · **Date**: 2026-12-01
+- **Prompt**: > viết nội dung REPORT.md, continuous-perf.md, AI_CRITIQUE.md, chạy AI phân tích rồi lập bảng misinterpretation từ .jtl thật, và chia commit vào 1 nhánh riêng, cùng với đó là tạo kịch bản để quay video demo
+- **AI actions**: created branch `feat/report-and-analysis`; split earlier uncommitted work into commits; wrote `docs/continuous-perf.md`, `docs/demo-script.md`, `REPORT.md`, `ai-audit/AI_CRITIQUE.md`; ran Interaction 7; recomputed numbers from the raw `.jtl`/`resource.csv`/source to check the analysis; built the misinterpretation and feasibility tables.
+- **Human review**: TODO – student must read REPORT sections 4, 7, 8, 9 and the critique, and replace anything that does not match their own experience (the critique is written in first person from the evidence but was drafted by the AI).
+
+## Interaction 7 – Independent AI analysis of the .jtl logs (Task 2)
+- **Tool/model**: Claude Code sub-agent (general-purpose), fresh context · **Date**: 2026-12-01
+- **Prompt** (verbatim, Vietnamese):
+  > Bạn là kỹ sư performance. Hãy phân tích 4 file JMeter .jtl (CSV) trong d:\KiemThuPM\hw05-eshop-performanceesults\{load,stress,spike,endurance}\*.jtl (kèm resource.csv cùng thư mục: cpu_pct là % trên tổng 4 logical core, working_set_mb là RAM của tiến trình node SUT). SUT là Express + sqlite3 ở d:\KiemThuPM\eshop-sutackend\server.js, laptop i3-1115G4 (2 core/4 luồng), JMeter và SUT chạy cùng máy. Kịch bản: Load = 50 thread, ramp 60s, 300s; Stress = ramp 0->1000 thread trong 300s, giữ tới 480s; Spike = nền 20 thread, vọt lên +300 thread trong 5s tại giây 90 giữ 60s; Endurance = 100 thread, 720s.
+  > Việc cần làm (chỉ ĐỌC dữ liệu…): 1. Tóm tắt kết quả mỗi kịch bản. 2. Đề xuất ngưỡng hiệu năng (SLA p95, RPS tối đa ổn định, ngưỡng thread, ngưỡng RAM). 3. Nhận xét tài nguyên và rò rỉ bộ nhớ. 4. Đề xuất 6–8 tối ưu hóa cho SUT (đọc server.js/database.js). Trả lời bằng tiếng Việt, Markdown, đánh số các nhận định (C1, C2...).
+  (The prompt as sent was slightly longer: it also forbade editing repo files and asked to save the report to a scratchpad file.)
+- **AI output**: full text in `ai-audit/ai_analysis_raw.md`, unedited.
+- **Human review**: see REPORT section 9 (5 misreadings were found (M1–M5) plus a script caveat; T5 cluster proposal rejected as stated).
