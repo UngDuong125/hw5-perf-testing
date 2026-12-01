@@ -1,3 +1,5 @@
 node_modules/
 *.log
 !results/**/*.jtl
+results/demo_*/
+!results/**/jmeter.log
