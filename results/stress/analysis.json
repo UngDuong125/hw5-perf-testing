@@ -1,0 +1,683 @@
+{
+  "file": "stress.jtl",
+  "exclude_tc": false,
+  "overall": {
+    "samples": 467802,
+    "errors": 0,
+    "error_pct": 0.0,
+    "avg_ms": 607.8,
+    "min_ms": 0,
+    "p50_ms": 554,
+    "p90_ms": 1212,
+    "p95_ms": 1409,
+    "p99_ms": 1723,
+    "max_ms": 2299,
+    "stdev_ms": 433.4,
+    "throughput_rps": 961.22,
+    "recv_kb_s": 499.61,
+    "duration_s": 486.7,
+    "max_threads": 1000
+  },
+  "labels": {
+    "Setup POST /api/register (seed CSV user)": {
+      "samples": 1000,
+      "errors": 0,
+      "error_pct": 0.0,
+      "avg_ms": 46.0,
+      "min_ms": 7,
+      "p50_ms": 47,
+      "p90_ms": 63,
+      "p95_ms": 67,
+      "p99_ms": 80,
+      "max_ms": 91,
+      "stdev_ms": 14.3,
+      "throughput_rps": 198.06,
+      "recv_kb_s": 61.49,
+      "duration_s": 5.0,
+      "max_threads": 10
+    },
+    "01 POST /api/login": {
+      "samples": 67045,
+      "errors": 0,
+      "error_pct": 0.0,
+      "avg_ms": 553.6,
+      "min_ms": 0,
+      "p50_ms": 541,
+      "p90_ms": 1014,
+      "p95_ms": 1129,
+      "p99_ms": 1394,
+      "max_ms": 1755,
+      "stdev_ms": 345.2,
+      "throughput_rps": 139.28,
+      "recv_kb_s": 89.33,
+      "duration_s": 481.4,
+      "max_threads": 1000
+    },
+    "02 GET /api/categories": {
+      "samples": 66971,
+      "errors": 0,
+      "error_pct": 0.0,
+      "avg_ms": 630.4,
+      "min_ms": 0,
+      "p50_ms": 638,
+      "p90_ms": 1121,
+      "p95_ms": 1256,
+      "p99_ms": 1469,
+      "max_ms": 1716,
+      "stdev_ms": 376.0,
+      "throughput_rps": 139.19,
+      "recv_kb_s": 48.66,
+      "duration_s": 481.1,
+      "max_threads": 1000
+    },
+    "03 GET /api/products": {
+      "samples": 66789,
+      "errors": 0,
+      "error_pct": 0.0,
+      "avg_ms": 569.5,
+      "min_ms": 0,
+      "p50_ms": 559,
+      "p90_ms": 1043,
+      "p95_ms": 1170,
+      "p99_ms": 1439,
+      "max_ms": 1757,
+      "stdev_ms": 355.3,
+      "throughput_rps": 138.83,
+      "recv_kb_s": 167.84,
+      "duration_s": 481.1,
+      "max_threads": 1000
+    },
+    "04 GET /api/products/{id}": {
+      "samples": 66682,
+      "errors": 0,
+      "error_pct": 0.0,
+      "avg_ms": 628.0,
+      "min_ms": 0,
+      "p50_ms": 628,
+      "p90_ms": 1131,
+      "p95_ms": 1276,
+      "p99_ms": 1499,
+      "max_ms": 1769,
+      "stdev_ms": 383.4,
+      "throughput_rps": 138.63,
+      "recv_kb_s": 62.46,
+      "duration_s": 481.0,
+      "max_threads": 1000
+    },
+    "05 POST /api/cart": {
+      "samples": 66537,
+      "errors": 0,
+      "error_pct": 0.0,
+      "avg_ms": 222.9,
+      "min_ms": 0,
+      "p50_ms": 195,
+      "p90_ms": 447,
+      "p95_ms": 550,
+      "p99_ms": 741,
+      "max_ms": 1225,
+      "stdev_ms": 166.7,
+      "throughput_rps": 138.42,
+      "recv_kb_s": 39.74,
+      "duration_s": 480.7,
+      "max_threads": 1000
+    },
+    "06 POST /api/apply-coupon": {
+      "samples": 66502,
+      "errors": 0,
+      "error_pct": 0.0,
+      "avg_ms": 980.7,
+      "min_ms": 0,
+      "p50_ms": 1067,
+      "p90_ms": 1655,
+      "p95_ms": 1765,
+      "p99_ms": 1946,
+      "max_ms": 2299,
+      "stdev_ms": 541.9,
+      "throughput_rps": 138.29,
+      "recv_kb_s": 54.24,
+      "duration_s": 480.9,
+      "max_threads": 1000
+    },
+    "07 POST /api/checkout": {
+      "samples": 66276,
+      "errors": 0,
+      "error_pct": 0.0,
+      "avg_ms": 679.1,
+      "min_ms": 4,
+      "p50_ms": 695,
+      "p90_ms": 1194,
+      "p95_ms": 1369,
+      "p99_ms": 1553,
+      "max_ms": 1750,
+      "stdev_ms": 402.1,
+      "throughput_rps": 137.89,
+      "recv_kb_s": 42.53,
+      "duration_s": 480.7,
+      "max_threads": 1000
+    }
+  },
+  "errors": [],
+  "bucket_s": 10,
+  "timeseries": [
+    {
+      "t_s": 0,
+      "rps": 140.4,
+      "p95_ms": 65,
+      "avg_ms": 33.6,
+      "error_pct": 0.0,
+      "threads": 17
+    },
+    {
+      "t_s": 10,
+      "rps": 315.1,
+      "p95_ms": 12,
+      "avg_ms": 3.9,
+      "error_pct": 0.0,
+      "threads": 50
+    },
+    {
+      "t_s": 20,
+      "rps": 612.2,
+      "p95_ms": 23,
+      "avg_ms": 7.6,
+      "error_pct": 0.0,
+      "threads": 84
+    },
+    {
+      "t_s": 30,
+      "rps": 831.7,
+      "p95_ms": 57,
+      "avg_ms": 20.1,
+      "error_pct": 0.0,
+      "threads": 117
+    },
+    {
+      "t_s": 40,
+      "rps": 932.0,
+      "p95_ms": 110,
+      "avg_ms": 42.1,
+      "error_pct": 0.0,
+      "threads": 150
+    },
+    {
+      "t_s": 50,
+      "rps": 958.2,
+      "p95_ms": 208,
+      "avg_ms": 75.0,
+      "error_pct": 0.0,
+      "threads": 184
+    },
+    {
+      "t_s": 60,
+      "rps": 978.0,
+      "p95_ms": 224,
+      "avg_ms": 101.6,
+      "error_pct": 0.0,
+      "threads": 217
+    },
+    {
+      "t_s": 70,
+      "rps": 974.1,
+      "p95_ms": 310,
+      "avg_ms": 140.9,
+      "error_pct": 0.0,
+      "threads": 251
+    },
+    {
+      "t_s": 80,
+      "rps": 1009.9,
+      "p95_ms": 318,
+      "avg_ms": 161.5,
+      "error_pct": 0.0,
+      "threads": 283
+    },
+    {
+      "t_s": 90,
+      "rps": 1021.5,
+      "p95_ms": 387,
+      "avg_ms": 196.5,
+      "error_pct": 0.0,
+      "threads": 318
+    },
+    {
+      "t_s": 100,
+      "rps": 1028.2,
+      "p95_ms": 449,
+      "avg_ms": 228.5,
+      "error_pct": 0.0,
+      "threads": 352
+    },
+    {
+      "t_s": 110,
+      "rps": 1022.8,
+      "p95_ms": 443,
+      "avg_ms": 256.3,
+      "error_pct": 0.0,
+      "threads": 385
+    },
+    {
+      "t_s": 120,
+      "rps": 1012.4,
+      "p95_ms": 542,
+      "avg_ms": 294.2,
+      "error_pct": 0.0,
+      "threads": 418
+    },
+    {
+      "t_s": 130,
+      "rps": 1033.1,
+      "p95_ms": 566,
+      "avg_ms": 322.4,
+      "error_pct": 0.0,
+      "threads": 452
+    },
+    {
+      "t_s": 140,
+      "rps": 1012.8,
+      "p95_ms": 649,
+      "avg_ms": 360.7,
+      "error_pct": 0.0,
+      "threads": 485
+    },
+    {
+      "t_s": 150,
+      "rps": 1025.2,
+      "p95_ms": 661,
+      "avg_ms": 380.9,
+      "error_pct": 0.0,
+      "threads": 518
+    },
+    {
+      "t_s": 160,
+      "rps": 1043.2,
+      "p95_ms": 707,
+      "avg_ms": 413.4,
+      "error_pct": 0.0,
+      "threads": 551
+    },
+    {
+      "t_s": 170,
+      "rps": 1040.7,
+      "p95_ms": 818,
+      "avg_ms": 441.8,
+      "error_pct": 0.0,
+      "threads": 586
+    },
+    {
+      "t_s": 180,
+      "rps": 1053.3,
+      "p95_ms": 819,
+      "avg_ms": 476.9,
+      "error_pct": 0.0,
+      "threads": 619
+    },
+    {
+      "t_s": 190,
+      "rps": 1043.2,
+      "p95_ms": 884,
+      "avg_ms": 508.5,
+      "error_pct": 0.0,
+      "threads": 653
+    },
+    {
+      "t_s": 200,
+      "rps": 1024.5,
+      "p95_ms": 988,
+      "avg_ms": 562.3,
+      "error_pct": 0.0,
+      "threads": 687
+    },
+    {
+      "t_s": 210,
+      "rps": 996.3,
+      "p95_ms": 1060,
+      "avg_ms": 597.1,
+      "error_pct": 0.0,
+      "threads": 719
+    },
+    {
+      "t_s": 220,
+      "rps": 1049.1,
+      "p95_ms": 1065,
+      "avg_ms": 620.7,
+      "error_pct": 0.0,
+      "threads": 753
+    },
+    {
+      "t_s": 230,
+      "rps": 993.8,
+      "p95_ms": 1132,
+      "avg_ms": 645.9,
+      "error_pct": 0.0,
+      "threads": 785
+    },
+    {
+      "t_s": 240,
+      "rps": 1049.0,
+      "p95_ms": 1188,
+      "avg_ms": 663.7,
+      "error_pct": 0.0,
+      "threads": 821
+    },
+    {
+      "t_s": 250,
+      "rps": 1032.9,
+      "p95_ms": 1227,
+      "avg_ms": 726.7,
+      "error_pct": 0.0,
+      "threads": 856
+    },
+    {
+      "t_s": 260,
+      "rps": 967.9,
+      "p95_ms": 1368,
+      "avg_ms": 785.2,
+      "error_pct": 0.0,
+      "threads": 886
+    },
+    {
+      "t_s": 270,
+      "rps": 1054.0,
+      "p95_ms": 1419,
+      "avg_ms": 751.7,
+      "error_pct": 0.0,
+      "threads": 921
+    },
+    {
+      "t_s": 280,
+      "rps": 918.9,
+      "p95_ms": 1593,
+      "avg_ms": 918.8,
+      "error_pct": 0.0,
+      "threads": 954
+    },
+    {
+      "t_s": 290,
+      "rps": 1055.4,
+      "p95_ms": 1438,
+      "avg_ms": 827.4,
+      "error_pct": 0.0,
+      "threads": 987
+    },
+    {
+      "t_s": 300,
+      "rps": 899.2,
+      "p95_ms": 1736,
+      "avg_ms": 968.7,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 310,
+      "rps": 1053.0,
+      "p95_ms": 1526,
+      "avg_ms": 900.2,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 320,
+      "rps": 1009.7,
+      "p95_ms": 1583,
+      "avg_ms": 905.9,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 330,
+      "rps": 1007.0,
+      "p95_ms": 1476,
+      "avg_ms": 871.2,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 340,
+      "rps": 1018.3,
+      "p95_ms": 1524,
+      "avg_ms": 873.3,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 350,
+      "rps": 988.1,
+      "p95_ms": 1566,
+      "avg_ms": 896.3,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 360,
+      "rps": 1073.2,
+      "p95_ms": 1527,
+      "avg_ms": 864.4,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 370,
+      "rps": 977.4,
+      "p95_ms": 1514,
+      "avg_ms": 908.3,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 380,
+      "rps": 960.7,
+      "p95_ms": 1613,
+      "avg_ms": 903.4,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 390,
+      "rps": 1015.1,
+      "p95_ms": 1556,
+      "avg_ms": 914.7,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 400,
+      "rps": 1041.9,
+      "p95_ms": 1585,
+      "avg_ms": 895.2,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 410,
+      "rps": 1007.4,
+      "p95_ms": 1533,
+      "avg_ms": 890.9,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 420,
+      "rps": 1009.5,
+      "p95_ms": 1552,
+      "avg_ms": 868.8,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 430,
+      "rps": 985.8,
+      "p95_ms": 1488,
+      "avg_ms": 894.4,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 440,
+      "rps": 998.0,
+      "p95_ms": 1626,
+      "avg_ms": 920.1,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 450,
+      "rps": 971.0,
+      "p95_ms": 1595,
+      "avg_ms": 893.9,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 460,
+      "rps": 970.9,
+      "p95_ms": 1647,
+      "avg_ms": 926.8,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 470,
+      "rps": 968.2,
+      "p95_ms": 1596,
+      "avg_ms": 949.8,
+      "error_pct": 0.0,
+      "threads": 1000
+    },
+    {
+      "t_s": 480,
+      "rps": 596.0,
+      "p95_ms": 1488,
+      "avg_ms": 864.8,
+      "error_pct": 0.0,
+      "threads": 1000
+    }
+  ],
+  "endurance": {
+    "sla": {
+      "p95_ms": 1000,
+      "error_pct": 1.0
+    },
+    "stable_buckets": 20,
+    "total_buckets": 47,
+    "max_stable_rps": 1053.3,
+    "threads_at_max_stable": 619,
+    "first_breach": {
+      "t_s": 210,
+      "rps": 996.3,
+      "p95_ms": 1060,
+      "avg_ms": 597.1,
+      "error_pct": 0.0,
+      "threads": 719
+    }
+  },
+  "sla_violations": [
+    {
+      "label": "01 POST /api/login",
+      "samples": 67045,
+      "errors": 0,
+      "error_pct": 0.0,
+      "avg_ms": 553.6,
+      "min_ms": 0,
+      "p50_ms": 541,
+      "p90_ms": 1014,
+      "p95_ms": 1129,
+      "p99_ms": 1394,
+      "max_ms": 1755,
+      "stdev_ms": 345.2,
+      "throughput_rps": 139.28,
+      "recv_kb_s": 89.33,
+      "duration_s": 481.4,
+      "max_threads": 1000
+    },
+    {
+      "label": "02 GET /api/categories",
+      "samples": 66971,
+      "errors": 0,
+      "error_pct": 0.0,
+      "avg_ms": 630.4,
+      "min_ms": 0,
+      "p50_ms": 638,
+      "p90_ms": 1121,
+      "p95_ms": 1256,
+      "p99_ms": 1469,
+      "max_ms": 1716,
+      "stdev_ms": 376.0,
+      "throughput_rps": 139.19,
+      "recv_kb_s": 48.66,
+      "duration_s": 481.1,
+      "max_threads": 1000
+    },
+    {
+      "label": "03 GET /api/products",
+      "samples": 66789,
+      "errors": 0,
+      "error_pct": 0.0,
+      "avg_ms": 569.5,
+      "min_ms": 0,
+      "p50_ms": 559,
+      "p90_ms": 1043,
+      "p95_ms": 1170,
+      "p99_ms": 1439,
+      "max_ms": 1757,
+      "stdev_ms": 355.3,
+      "throughput_rps": 138.83,
+      "recv_kb_s": 167.84,
+      "duration_s": 481.1,
+      "max_threads": 1000
+    },
+    {
+      "label": "04 GET /api/products/{id}",
+      "samples": 66682,
+      "errors": 0,
+      "error_pct": 0.0,
+      "avg_ms": 628.0,
+      "min_ms": 0,
+      "p50_ms": 628,
+      "p90_ms": 1131,
+      "p95_ms": 1276,
+      "p99_ms": 1499,
+      "max_ms": 1769,
+      "stdev_ms": 383.4,
+      "throughput_rps": 138.63,
+      "recv_kb_s": 62.46,
+      "duration_s": 481.0,
+      "max_threads": 1000
+    },
+    {
+      "label": "06 POST /api/apply-coupon",
+      "samples": 66502,
+      "errors": 0,
+      "error_pct": 0.0,
+      "avg_ms": 980.7,
+      "min_ms": 0,
+      "p50_ms": 1067,
+      "p90_ms": 1655,
+      "p95_ms": 1765,
+      "p99_ms": 1946,
+      "max_ms": 2299,
+      "stdev_ms": 541.9,
+      "throughput_rps": 138.29,
+      "recv_kb_s": 54.24,
+      "duration_s": 480.9,
+      "max_threads": 1000
+    },
+    {
+      "label": "07 POST /api/checkout",
+      "samples": 66276,
+      "errors": 0,
+      "error_pct": 0.0,
+      "avg_ms": 679.1,
+      "min_ms": 4,
+      "p50_ms": 695,
+      "p90_ms": 1194,
+      "p95_ms": 1369,
+      "p99_ms": 1553,
+      "max_ms": 1750,
+      "stdev_ms": 402.1,
+      "throughput_rps": 137.89,
+      "recv_kb_s": 42.53,
+      "duration_s": 480.7,
+      "max_threads": 1000
+    }
+  ]
+}
