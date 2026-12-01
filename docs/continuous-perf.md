@@ -55,7 +55,7 @@ Reasons, taken from my data:
 
 - **Per label, not TOTAL.** In `results/load/analysis.md` the TOTAL p95 is 39 ms while every workflow label has p95 ≤ 12 ms. The TOTAL row is polluted by the 1000 setUp `register` calls (p95 65 ms). A gate on TOTAL would react to the setup group, not to the workflow.
 - **Absolute floor.** Most labels sit at 2–12 ms p95 under Load. A relative rule alone would fire on 3 ms → 4 ms (+33 %), which is scheduler noise on a shared laptop. The 15 ms floor ignores that.
-- **Confirm by re-run.** A single spike must not block a merge. In the endurance run the p95 of the 10 s buckets jumped from about 12 ms to 58 ms for one bucket (t = 320 s) and returned to normal, with 0 % errors. A rule that fires on one bucket would raise a false alarm. The gate uses the whole-run p95 per label and requires 2 of 2 runs.
+- **Confirm by re-run.** A single spike must not block a merge. In the endurance run the p95 of the 10 s buckets jumped from about 12 ms to 58 ms for one bucket (t = 320 s), after a smaller 21–45 ms bump at t = 180–210 s, and returned to normal each time, with 0 % errors. A rule that fires on one bucket would raise a false alarm. The gate uses the whole-run p95 per label and requires 2 of 2 runs.
 - **Baseline = median of the last 5 `main` runs**, so one lucky or unlucky run does not move it.
 - **Same-load comparison only.** Baseline and candidate use the same thread count and think time. Comparing a 50-VU run with a 100-VU run measures the load, not the code (login p95 went from 4 ms at 50 VU to 11 ms at 100 VU in my own runs).
 
