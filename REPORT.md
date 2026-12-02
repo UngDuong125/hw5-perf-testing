@@ -125,17 +125,17 @@ Threshold numbers for this laptop:
 
 ## 8. Bugs / performance issues
 
-Findings from the SUT source and the runs. B1–B6 were **reproduced on 2026-12-02** with `curl` on a fresh copy of the SUT (real output in `docs/github-issues-draft.md`). B2 already exists as issue #5 in the repository (HW04). Issue links: **TODO – drafts are in `docs/github-issues-draft.md`, to be filed after the student has reviewed them**; screenshots must be attached to each issue.
+Findings from the SUT source and the runs. B1–B6 were **reproduced on 2026-12-02** with `curl` on a fresh copy of the SUT (real output in `docs/github-issues-draft.md`). B2 already exists as issue #5 in the repository (HW04). Issues were filed on 2026-12-02 in https://github.com/UngDuong125/eshop-sut/issues (#12–#17, plus a comment on the existing #5). Screenshots are attached to each issue by the student.
 
-| ID | Type | Description | How found |
-|---|---|---|---|
-| B1 | Functional | Account locks after the **2nd** wrong password, not the 3rd (`login_attempts + 2`, lock when ≥ 3) | reproduced (curl) |
-| B2 | Functional | Coupon `SAVE10` (type percent, value 10) computes `floor(total × (1 − 10))`, a negative discount, so the final amount is **larger** than the total | reproduced: `SAVE10` on 1,000,000 → discount −9,000,000, final 10,000,000; coupon excluded from CSV; already issue #5 |
-| B3 | Functional | `GET /api/products/{id}` returns **200 with `{}`** for an unknown id instead of 404; for even ids the price is returned as a string | code reading; JMeter assertion added |
-| B4 | Security | Login response returns the whole `user` row including the **plain-text password**; passwords are stored in plain text; JWT has no expiry | reproduced (curl) |
-| B5 | Security | `GET /api/products?search=` builds SQL by string concatenation; a `UNION SELECT` returns the `users` table (emails and passwords) | reproduced (curl) |
-| B6 | Functional | `POST /api/checkout` trusts `total_amount` from the client and does not read or clear the cart; carts live in an in-memory object that is never freed | reproduced (curl) |
-| P1 | Performance | Under 1000 threads latency grows to ~900 ms avg with ~1000 req/s flat; node uses ≈ 1 of 4 logical cores. `apply-coupon` is the slowest step (avg 981 ms) | Stress run |
+| ID | Type | Description | How found | Issue |
+|---|---|---|---|---|
+| B1 | Functional | Account locks after the **2nd** wrong password, not the 3rd (`login_attempts + 2`, lock when ≥ 3) | reproduced (curl) | [#12](https://github.com/UngDuong125/eshop-sut/issues/12) |
+| B2 | Functional | Coupon `SAVE10` (type percent, value 10) computes `floor(total × (1 − 10))`, a negative discount, so the final amount is **larger** than the total | reproduced: `SAVE10` on 1,000,000 → discount −9,000,000, final 10,000,000; coupon excluded from CSV; already issue #5 | existing [#5](https://github.com/UngDuong125/eshop-sut/issues/5) (comment added) |
+| B3 | Functional | `GET /api/products/{id}` returns **200 with `{}`** for an unknown id instead of 404; for even ids the price is returned as a string | code reading; JMeter assertion added | [#13](https://github.com/UngDuong125/eshop-sut/issues/13) |
+| B4 | Security | Login response returns the whole `user` row including the **plain-text password**; passwords are stored in plain text; JWT has no expiry | reproduced (curl) | [#14](https://github.com/UngDuong125/eshop-sut/issues/14) |
+| B5 | Security | `GET /api/products?search=` builds SQL by string concatenation; a `UNION SELECT` returns the `users` table (emails and passwords) | reproduced (curl) | [#15](https://github.com/UngDuong125/eshop-sut/issues/15) |
+| B6 | Functional | `POST /api/checkout` trusts `total_amount` from the client and does not read or clear the cart; carts live in an in-memory object that is never freed | reproduced (curl) | [#16](https://github.com/UngDuong125/eshop-sut/issues/16) |
+| P1 | Performance | Under 1000 threads latency grows to ~900 ms avg with ~1000 req/s flat; node uses ≈ 1 of 4 logical cores. `apply-coupon` is the slowest step (avg 981 ms) | Stress run | [#17](https://github.com/UngDuong125/eshop-sut/issues/17) |
 
 ## 9. Task 2 – AI analysis & misinterpretation hunt
 

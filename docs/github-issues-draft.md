@@ -1,6 +1,6 @@
 # Draft GitHub Issues for `UngDuong125/eshop-sut`
 
-Status: **drafts, not filed.** Every functional/security bug below was reproduced on 2026-12-02 against a clean copy of `backend/` (fresh DB, `node server.js`, requests sent with `curl`). The output shown is the real output. Admin credentials are redacted in the text.
+Status: **filed on 2026-12-02 as #12–#17 (comment on #5).** Every functional/security bug below was reproduced on 2026-12-02 against a clean copy of `backend/` (fresh DB, `node server.js`, requests sent with `curl`). The output shown is the real output. Admin credentials are redacted in the text.
 
 Existing issues #1–#11 (from HW04) use the title format `[FR-xx][BUG-nn] …`. These drafts continue that format (BUG-12 onward) and add a `PERF-01` item.
 

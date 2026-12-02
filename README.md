@@ -15,7 +15,7 @@
 - Scenarios run: Load (50 VU, 5 min), Stress (0→1000 VU, 8 min), Spike (20→320 VU), Endurance (100 VU, 12 min); all 0 % errors
 - Endpoint groups: auth-heavy (register/login), read-heavy (categories/products), transactional (cart/apply-coupon/checkout)
 - Endurance threshold: saturation plateau ≈ 1000 req/s (Stress), p95 ≤ 1000 ms up to ~690 threads; 12-min soak at ~100 req/s stable, node RAM ceiling 176.6 MB (see REPORT §7 for the caveat)
-- Bugs / perf issues: B1–B6, P1 listed in REPORT §8; GitHub Issues links: TODO (student to file)
+- Bugs / perf issues: B1–B6, P1 listed in REPORT §8; GitHub Issues: [#12](https://github.com/UngDuong125/eshop-sut/issues/12), [#13](https://github.com/UngDuong125/eshop-sut/issues/13), [#14](https://github.com/UngDuong125/eshop-sut/issues/14), [#15](https://github.com/UngDuong125/eshop-sut/issues/15), [#16](https://github.com/UngDuong125/eshop-sut/issues/16), [#17](https://github.com/UngDuong125/eshop-sut/issues/17), comment on [#5](https://github.com/UngDuong125/eshop-sut/issues/5)
 - Demo video: TODO (unlisted YouTube)
 - Skill demo video: TODO
 - Repo: TODO
