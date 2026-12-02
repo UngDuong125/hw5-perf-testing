@@ -3,3 +3,4 @@ node_modules/
 !results/**/*.jtl
 results/demo_*/
 !results/**/jmeter.log
+2026.HW05.Performance*.pdf

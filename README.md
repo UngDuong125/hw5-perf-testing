@@ -17,6 +17,8 @@
 - Endpoint groups: auth-heavy (register/login), read-heavy (categories/products), transactional (cart/apply-coupon/checkout)
 - Endurance threshold: saturation plateau ≈ 1000 req/s (Stress), p95 ≤ 1000 ms up to ~690 threads; 12-min soak at ~100 req/s stable, node RAM ceiling 176.6 MB (see REPORT §7 for the caveat)
 - Bugs / perf issues: B1–B6, P1 listed in REPORT §8; GitHub Issues: [#12](https://github.com/UngDuong125/eshop-sut/issues/12), [#13](https://github.com/UngDuong125/eshop-sut/issues/13), [#14](https://github.com/UngDuong125/eshop-sut/issues/14), [#15](https://github.com/UngDuong125/eshop-sut/issues/15), [#16](https://github.com/UngDuong125/eshop-sut/issues/16), [#17](https://github.com/UngDuong125/eshop-sut/issues/17), comment on [#5](https://github.com/UngDuong125/eshop-sut/issues/5)
+- Screenshots of the GitHub Issues page: `evidence/issues/github_issues_list.png`, `github_issue_{12..17,5}.png` (curl reproductions: `bug12..16_*.png`)
+- PDFs: `pdf/REPORT.pdf`, `pdf/AI_AUDIT_REPORT.pdf` (with prompt log), `pdf/AI_CRITIQUE.pdf`
 - Demo video: https://youtu.be/Lu0KoKPWOS0 (unlisted YouTube)
 - Skill demo video: 
 - Repo: https://github.com/UngDuong125/eshop-sut
