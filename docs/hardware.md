@@ -16,4 +16,4 @@ JMeter and the SUT ran on the same laptop, so load generator and server compete 
 
 Collected with `Get-CimInstance` (Win32_Processor / ComputerSystem / DiskDrive / OperatingSystem).
 
-TODO (manual): attach a `dxdiag` screenshot to `evidence/hardware/`.
+dxdiag screenshots (taken 2026-12-02, computer name `BINH`): `evidence/hardware/dxdiag_system.png` and `evidence/hardware/dxdiag_display.png`. dxdiag reports 16384 MB RAM and an Intel UHD Graphics adapter (driver 31.0.101.4255).

@@ -17,7 +17,7 @@ SUT: EShop backend (`ttbhanh/eshop-sut`, Express 5 + sqlite3, port 3000). The da
 | Node.js (SUT) | v24.20.0 |
 | JMeter | 5.6.3, non-GUI, OpenJDK 21.0.12 |
 
-Limitation: **JMeter and the SUT run on the same laptop**, so they compete for the same 4 logical cores. Capacity numbers below are lower than a dedicated server would give. See `docs/hardware.md`. The dxdiag screenshot is still to be added to `evidence/hardware/` (manual step).
+Limitation: **JMeter and the SUT run on the same laptop**, so they compete for the same 4 logical cores. Capacity numbers below are lower than a dedicated server would give. See `docs/hardware.md`. dxdiag screenshots: `evidence/hardware/dxdiag_system.png`, `evidence/hardware/dxdiag_display.png` (computer name `BINH`).
 
 ## 2. Workflow & endpoint-group coverage
 
