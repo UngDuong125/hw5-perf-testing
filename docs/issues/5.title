@@ -1,0 +1,1 @@
+[FR-08][BUG-16] POST /api/checkout accepts any total_amount (even negative) and ignores the cart

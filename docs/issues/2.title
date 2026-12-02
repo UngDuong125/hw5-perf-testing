@@ -1,0 +1,1 @@
+[FR-06][BUG-13] GET /api/products/:id returns 200 with {} for an unknown id, and price type differs by id

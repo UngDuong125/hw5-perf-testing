@@ -1,0 +1,1 @@
+[FR-05][BUG-15] SQL injection in GET /api/products?search= exposes the users table (including admin credentials)

@@ -1,0 +1,1 @@
+[FR-02][BUG-14] Login response exposes the plain-text password; passwords are stored in plain text; JWT never expires

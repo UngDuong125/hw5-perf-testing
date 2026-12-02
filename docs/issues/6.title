@@ -1,0 +1,1 @@
+[FR-05][PERF-01] Throughput saturates at about 1000 req/s; p95 exceeds 1 s above ~700 concurrent users on the e2e workflow
