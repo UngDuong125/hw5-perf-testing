@@ -1,3 +1,37 @@
+commit ea7e9d7f9358b41a6d1104a009accb548ced3a0a
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-02 12:26:14 +0700
+
+    docs: add PDFs, GitHub Issues screenshots, remove stray files
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ .gitignore                             |   1 +
+ README.md                              |   2 ++
+ evidence/issues/github_issue_12.png    | Bin 0 -> 115998 bytes
+ evidence/issues/github_issue_13.png    | Bin 0 -> 117450 bytes
+ evidence/issues/github_issue_14.png    | Bin 0 -> 111182 bytes
+ evidence/issues/github_issue_15.png    | Bin 0 -> 115816 bytes
+ evidence/issues/github_issue_16.png    | Bin 0 -> 111396 bytes
+ evidence/issues/github_issue_17.png    | Bin 0 -> 171256 bytes
+ evidence/issues/github_issue_5.png     | Bin 0 -> 106222 bytes
+ evidence/issues/github_issues_list.png | Bin 0 -> 137313 bytes
+ pdf/AI_AUDIT_REPORT.pdf                | Bin 0 -> 607073 bytes
+ pdf/AI_CRITIQUE.pdf                    | Bin 0 -> 49739 bytes
+ pdf/REPORT.pdf                         | Bin 0 -> 305166 bytes
+ 13 files changed, 3 insertions(+)
+
+commit 08c8ca44f00450359a07b07083e1af717d17e32a
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-02 12:14:56 +0700
+
+    docs: add git commit log
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ git_commit_log.txt | 895 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 895 insertions(+)
+
 commit 7f0535e19f5319a3b559d90cb0df6c745aca2cef
 Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
 Date:   2026-12-02 12:14:47 +0700
