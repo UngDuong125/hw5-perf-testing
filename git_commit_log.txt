@@ -1,0 +1,895 @@
+commit 7f0535e19f5319a3b559d90cb0df6c745aca2cef
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-02 12:14:47 +0700
+
+    docs(audit): add full prompt log appendix, fill TODOs, add links, self-assessment
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ README.md                             |  27 +-
+ ai-audit/AI_AUDIT_APPENDIX_PROMPTS.md | 902 ++++++++++++++++++++++++++++++++++
+ ai-audit/AI_AUDIT_REPORT.md           |  19 +-
+ ai-audit/AI_CRITIQUE.md               |   4 +-
+ 4 files changed, 932 insertions(+), 20 deletions(-)
+
+commit c5eb7285bbf623786e39d7ec327db9cd779c552f
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-02 11:59:52 +0700
+
+    docs(issues): add issue screenshots and note where they are hosted
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ REPORT.md                          |   4 ++--
+ docs/github-issues-draft.md        |   2 +-
+ evidence/issues/bug12_lockout.png  | Bin 0 -> 23699 bytes
+ evidence/issues/bug13_product.png  | Bin 0 -> 22657 bytes
+ evidence/issues/bug14_password.png | Bin 0 -> 23395 bytes
+ evidence/issues/bug15_sqli.png     | Bin 0 -> 24500 bytes
+ evidence/issues/bug16_checkout.png | Bin 0 -> 25832 bytes
+ 7 files changed, 3 insertions(+), 3 deletions(-)
+
+commit 2f7c03752006c1d7b2e2603b32158ef0dbf81d3b
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-02 11:44:37 +0700
+
+    docs(issues): record filed GitHub issues #12-#17 in report and README
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ README.md                   |  2 +-
+ REPORT.md                   | 20 ++++++++++----------
+ docs/github-issues-draft.md |  2 +-
+ 3 files changed, 12 insertions(+), 12 deletions(-)
+
+commit 75f28602cdff793a035a5367b8773c6fc6e45279
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-02 11:37:42 +0700
+
+    chore(issues): split issue drafts into files and add gh posting script
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ docs/issues/1.md         | 20 ++++++++++++++++++++
+ docs/issues/1.title      |  1 +
+ docs/issues/2.md         | 18 ++++++++++++++++++
+ docs/issues/2.title      |  1 +
+ docs/issues/3.md         | 19 +++++++++++++++++++
+ docs/issues/3.title      |  1 +
+ docs/issues/4.md         | 22 ++++++++++++++++++++++
+ docs/issues/4.title      |  1 +
+ docs/issues/5.md         | 20 ++++++++++++++++++++
+ docs/issues/5.title      |  1 +
+ docs/issues/6.md         | 11 +++++++++++
+ docs/issues/6.title      |  1 +
+ docs/issues/comment-5.md |  6 ++++++
+ scripts/post_issues.ps1  | 14 ++++++++++++++
+ 14 files changed, 136 insertions(+)
+
+commit ddc9e5042d622216cb87e06872c909b762cfbdf1
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-02 08:50:04 +0700
+
+    docs(issues): reproduce SUT bugs and draft GitHub issues
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ REPORT.md                   |  12 ++--
+ docs/github-issues-draft.md | 160 ++++++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 166 insertions(+), 6 deletions(-)
+
+commit dce391126a36c9a2a1f8eb2dc57b9ac0b3fb2b4d
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-02 08:07:07 +0700
+
+    docs(hardware): add dxdiag System and Display screenshots
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ REPORT.md                            |   2 +-
+ docs/hardware.md                     |   2 +-
+ evidence/hardware/dxdiag_display.png | Bin 0 -> 39402 bytes
+ evidence/hardware/dxdiag_system.png  | Bin 0 -> 42972 bytes
+ 4 files changed, 2 insertions(+), 2 deletions(-)
+
+commit 753aad70957116bc0e5c688192d3953ea50a8cd6
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:15:47 +0700
+
+    docs(ci): correct the endurance noise example (21-45 ms bump plus one 58 ms bucket)
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ docs/continuous-perf.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 689b98e2ece9983e2e6665a021cca083292183ab
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:15:44 +0700
+
+    docs(audit): log interactions 5-7 and fill README summary
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ README.md                   |  8 +++++---
+ ai-audit/AI_AUDIT_REPORT.md | 29 ++++++++++++++++++++++++++++-
+ 2 files changed, 33 insertions(+), 4 deletions(-)
+
+commit f478a9b82fea54dbf4bf7bf60bae7a3d1dc46da5
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:15:43 +0700
+
+    docs(audit): add AI critique
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ ai-audit/AI_CRITIQUE.md | 6 +++++-
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+
+commit 7746de9b5cea1faa86e7e7f19839372b733f4d41
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:15:43 +0700
+
+    docs(report): write report sections 1-11 incl. plan review, results, endurance threshold, misinterpretation and optimisation tables
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ REPORT.md | 210 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++------
+ 1 file changed, 192 insertions(+), 18 deletions(-)
+
+commit 65c89374d0f623273289bf71dfcf8c4faa3dba53
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:15:43 +0700
+
+    docs(analysis): store the raw AI analysis of the .jtl logs (Task 2 input)
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ ai-audit/ai_analysis_raw.md | 80 +++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 80 insertions(+)
+
+commit 637e61b9ae962dab4fd90068652b69ba72769e4b
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:11:22 +0700
+
+    docs(demo): add Vietnamese recording script for demo and skill videos
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ docs/demo-script.md | 157 ++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 157 insertions(+)
+
+commit 7c0064c3195773030447be38b2a23ceea5462242
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:11:22 +0700
+
+    docs(ci): add continuous performance testing proposal with flow chart and trade-offs
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ docs/continuous-perf.md | 80 +++++++++++++++++++++++++++++++++++++++++++++++--
+ 1 file changed, 78 insertions(+), 2 deletions(-)
+
+commit 88c7579745fe43af23e9fcd813087ece28bcc904
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:11:17 +0700
+
+    test(endurance): add raw .jtl, HTML report, resource.csv and analysis for the endurance run
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ results/endurance/analysis.json                    |   759 +
+ results/endurance/analysis.md                      |   107 +
+ results/endurance/endurance.jtl                    | 69422 +++++++++++++++++++
+ results/endurance/jmeter.console.txt               |   Bin 0 -> 13160 bytes
+ results/endurance/jmeter.log                       |   424 +
+ results/endurance/report/content/css/dashboard.css |    48 +
+ .../endurance/report/content/css/jquery-ui.min.css |     7 +
+ .../report/content/css/jquery-ui.structure.min.css |     5 +
+ .../report/content/css/jquery-ui.theme.min.css     |     5 +
+ results/endurance/report/content/css/legends.css   |    61 +
+ .../endurance/report/content/css/theme.blue.css    |   233 +
+ results/endurance/report/content/js/curvedLines.js |   483 +
+ results/endurance/report/content/js/customGraph.js |    50 +
+ .../report/content/js/dashboard-commons.js         |   462 +
+ results/endurance/report/content/js/dashboard.js   |   235 +
+ results/endurance/report/content/js/graph.js       |  1416 +
+ results/endurance/report/content/js/hashtable.js   |   402 +
+ .../endurance/report/content/js/jquery-ui.min.js   |    13 +
+ .../endurance/report/content/js/jquery.cookie.js   |   117 +
+ .../report/content/js/jquery.flot.stack.js         |    83 +
+ .../content/js/jquery.numberformatter-1.2.3.min.js |     1 +
+ .../report/content/js/jquery.tablesorter.min.js    |     2 +
+ .../report/content/pages/CustomsGraphs.html        |   176 +
+ .../endurance/report/content/pages/OverTime.html   |   512 +
+ .../report/content/pages/ResponseTimes.html        |   373 +
+ .../endurance/report/content/pages/Throughput.html |   463 +
+ .../endurance/report/content/pages/icon-apache.png |   Bin 0 -> 4944 bytes
+ results/endurance/report/index.html                |   203 +
+ results/endurance/report/sbadmin2-1.0.7/README.md  |    27 +
+ results/endurance/report/sbadmin2-1.0.7/bower.json |    39 +
+ .../bower_components/bootstrap/.bower.json         |    48 +
+ .../bower_components/bootstrap/README.md           |   134 +
+ .../bootstrap/dist/css/bootstrap.min.css           |     6 +
+ .../dist/fonts/glyphicons-halflings-regular.eot    |   Bin 0 -> 20127 bytes
+ .../dist/fonts/glyphicons-halflings-regular.svg    |   288 +
+ .../dist/fonts/glyphicons-halflings-regular.ttf    |   Bin 0 -> 45404 bytes
+ .../dist/fonts/glyphicons-halflings-regular.woff   |   Bin 0 -> 23424 bytes
+ .../dist/fonts/glyphicons-halflings-regular.woff2  |   Bin 0 -> 18028 bytes
+ .../bootstrap/dist/js/bootstrap.min.js             |     7 +
+ .../bower_components/flot-axislabels/.bower.json   |    14 +
+ .../bower_components/flot-axislabels/README.md     |   101 +
+ .../flot-axislabels/jquery.flot.axislabels.js      |   466 +
+ .../bower_components/flot.tooltip/.bower.json      |    24 +
+ .../bower_components/flot.tooltip/bower.json       |    13 +
+ .../flot.tooltip/js/excanvas.min.js                |     1 +
+ .../flot.tooltip/js/jquery.flot.js                 |  3168 +
+ .../flot.tooltip/js/jquery.flot.tooltip.js         |   490 +
+ .../flot.tooltip/js/jquery.flot.tooltip.min.js     |    12 +
+ .../flot.tooltip/js/jquery.flot.tooltip.source.js  |   479 +
+ .../bower_components/flot/.bower.json              |    19 +
+ .../bower_components/flot/.travis.yml              |     3 +
+ .../sbadmin2-1.0.7/bower_components/flot/API.md    |  1498 +
+ .../bower_components/flot/CONTRIBUTING.md          |    98 +
+ .../sbadmin2-1.0.7/bower_components/flot/FAQ.md    |    75 +
+ .../sbadmin2-1.0.7/bower_components/flot/Makefile  |    12 +
+ .../sbadmin2-1.0.7/bower_components/flot/NEWS.md   |  1026 +
+ .../bower_components/flot/PLUGINS.md               |   143 +
+ .../sbadmin2-1.0.7/bower_components/flot/README.md |   110 +
+ .../bower_components/flot/component.json           |     8 +
+ .../bower_components/flot/excanvas.js              |  1428 +
+ .../bower_components/flot/excanvas.min.js          |     1 +
+ .../bower_components/flot/flot.jquery.json         |    27 +
+ .../bower_components/flot/jquery.colorhelpers.js   |   180 +
+ .../bower_components/flot/jquery.flot.canvas.js    |   345 +
+ .../flot/jquery.flot.categories.js                 |   190 +
+ .../bower_components/flot/jquery.flot.crosshair.js |   176 +
+ .../bower_components/flot/jquery.flot.errorbars.js |   353 +
+ .../flot/jquery.flot.fillbetween.js                |   226 +
+ .../bower_components/flot/jquery.flot.image.js     |   241 +
+ .../bower_components/flot/jquery.flot.js           |  3168 +
+ .../bower_components/flot/jquery.flot.navigate.js  |   346 +
+ .../bower_components/flot/jquery.flot.pie.js       |   820 +
+ .../bower_components/flot/jquery.flot.resize.js    |    59 +
+ .../bower_components/flot/jquery.flot.selection.js |   360 +
+ .../bower_components/flot/jquery.flot.stack.js     |   188 +
+ .../bower_components/flot/jquery.flot.symbol.js    |    71 +
+ .../bower_components/flot/jquery.flot.threshold.js |   142 +
+ .../bower_components/flot/jquery.flot.time.js      |   432 +
+ .../bower_components/flot/package.json             |    11 +
+ .../bower_components/font-awesome/.bower.json      |    36 +
+ .../bower_components/font-awesome/.npmignore       |    42 +
+ .../bower_components/font-awesome/bower.json       |    23 +
+ .../font-awesome/css/font-awesome.css              |  1672 +
+ .../font-awesome/css/font-awesome.min.css          |     4 +
+ .../font-awesome/fonts/FontAwesome.otf             |   Bin 0 -> 85908 bytes
+ .../font-awesome/fonts/fontawesome-webfont.eot     |   Bin 0 -> 56006 bytes
+ .../font-awesome/fonts/fontawesome-webfont.svg     |   520 +
+ .../font-awesome/fonts/fontawesome-webfont.ttf     |   Bin 0 -> 112160 bytes
+ .../font-awesome/fonts/fontawesome-webfont.woff    |   Bin 0 -> 65452 bytes
+ .../font-awesome/less/bordered-pulled.less         |    16 +
+ .../bower_components/font-awesome/less/core.less   |    11 +
+ .../bower_components/font-awesome/less/extras.less |     2 +
+ .../font-awesome/less/fixed-width.less             |     6 +
+ .../font-awesome/less/font-awesome.less            |    17 +
+ .../bower_components/font-awesome/less/icons.less  |   552 +
+ .../bower_components/font-awesome/less/larger.less |    13 +
+ .../bower_components/font-awesome/less/list.less   |    19 +
+ .../bower_components/font-awesome/less/mixins.less |    25 +
+ .../bower_components/font-awesome/less/path.less   |    14 +
+ .../font-awesome/less/rotated-flipped.less         |    20 +
+ .../font-awesome/less/spinning.less                |    29 +
+ .../font-awesome/less/stacked.less                 |    20 +
+ .../font-awesome/less/variables.less               |   561 +
+ .../font-awesome/scss/_bordered-pulled.scss        |    16 +
+ .../bower_components/font-awesome/scss/_core.scss  |    11 +
+ .../font-awesome/scss/_extras.scss                 |    44 +
+ .../font-awesome/scss/_fixed-width.scss            |     6 +
+ .../bower_components/font-awesome/scss/_icons.scss |   552 +
+ .../font-awesome/scss/_larger.scss                 |    13 +
+ .../bower_components/font-awesome/scss/_list.scss  |    19 +
+ .../font-awesome/scss/_mixins.scss                 |    25 +
+ .../bower_components/font-awesome/scss/_path.scss  |    14 +
+ .../font-awesome/scss/_rotated-flipped.scss        |    20 +
+ .../font-awesome/scss/_spinning.scss               |    29 +
+ .../font-awesome/scss/_stacked.scss                |    20 +
+ .../font-awesome/scss/_variables.scss              |   561 +
+ .../font-awesome/scss/font-awesome.scss            |    17 +
+ .../bower_components/jquery/.bower.json            |    37 +
+ .../bower_components/jquery/bower.json             |    27 +
+ .../bower_components/jquery/dist/jquery.js         | 10364 +++
+ .../bower_components/jquery/dist/jquery.min.js     |     2 +
+ .../bower_components/jquery/dist/jquery.min.map    |     1 +
+ .../bower_components/metisMenu/.bower.json         |    45 +
+ .../bower_components/metisMenu/README.md           |   113 +
+ .../metisMenu/dist/metisMenu.min.css               |    10 +
+ .../metisMenu/dist/metisMenu.min.js                |     9 +
+ .../report/sbadmin2-1.0.7/dist/css/sb-admin-2.css  |   431 +
+ .../report/sbadmin2-1.0.7/dist/js/sb-admin-2.js    |    36 +
+ .../report/sbadmin2-1.0.7/less/mixins.less         |     1 +
+ .../report/sbadmin2-1.0.7/less/sb-admin-2.less     |   366 +
+ .../report/sbadmin2-1.0.7/less/variables.less      |    14 +
+ results/endurance/report/statistics.json           |   146 +
+ results/endurance/resource.csv                     |   365 +
+ results/endurance/run-info.txt                     |   Bin 0 -> 224 bytes
+ results/endurance/sut.err.log                      |     0
+ results/endurance/sut.out.log                      |     3 +
+ 136 files changed, 110054 insertions(+)
+
+commit c270a740c9556183208b1ead1613296df152bc84
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:11:16 +0700
+
+    test(spike): add raw .jtl, HTML report, resource.csv and analysis for the spike run
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ results/spike/analysis.json                        |   375 +
+ results/spike/analysis.md                          |    59 +
+ results/spike/jmeter.console.txt                   |   Bin 0 -> 5586 bytes
+ results/spike/jmeter.log                           |   834 +
+ results/spike/report/content/css/dashboard.css     |    48 +
+ results/spike/report/content/css/jquery-ui.min.css |     7 +
+ .../report/content/css/jquery-ui.structure.min.css |     5 +
+ .../report/content/css/jquery-ui.theme.min.css     |     5 +
+ results/spike/report/content/css/legends.css       |    61 +
+ results/spike/report/content/css/theme.blue.css    |   233 +
+ results/spike/report/content/js/curvedLines.js     |   483 +
+ results/spike/report/content/js/customGraph.js     |    50 +
+ .../spike/report/content/js/dashboard-commons.js   |   462 +
+ results/spike/report/content/js/dashboard.js       |   235 +
+ results/spike/report/content/js/graph.js           |  1416 ++
+ results/spike/report/content/js/hashtable.js       |   402 +
+ results/spike/report/content/js/jquery-ui.min.js   |    13 +
+ results/spike/report/content/js/jquery.cookie.js   |   117 +
+ .../spike/report/content/js/jquery.flot.stack.js   |    83 +
+ .../content/js/jquery.numberformatter-1.2.3.min.js |     1 +
+ .../report/content/js/jquery.tablesorter.min.js    |     2 +
+ .../spike/report/content/pages/CustomsGraphs.html  |   176 +
+ results/spike/report/content/pages/OverTime.html   |   512 +
+ .../spike/report/content/pages/ResponseTimes.html  |   373 +
+ results/spike/report/content/pages/Throughput.html |   463 +
+ results/spike/report/content/pages/icon-apache.png |   Bin 0 -> 4944 bytes
+ results/spike/report/index.html                    |   203 +
+ results/spike/report/sbadmin2-1.0.7/README.md      |    27 +
+ results/spike/report/sbadmin2-1.0.7/bower.json     |    39 +
+ .../bower_components/bootstrap/.bower.json         |    48 +
+ .../bower_components/bootstrap/README.md           |   134 +
+ .../bootstrap/dist/css/bootstrap.min.css           |     6 +
+ .../dist/fonts/glyphicons-halflings-regular.eot    |   Bin 0 -> 20127 bytes
+ .../dist/fonts/glyphicons-halflings-regular.svg    |   288 +
+ .../dist/fonts/glyphicons-halflings-regular.ttf    |   Bin 0 -> 45404 bytes
+ .../dist/fonts/glyphicons-halflings-regular.woff   |   Bin 0 -> 23424 bytes
+ .../dist/fonts/glyphicons-halflings-regular.woff2  |   Bin 0 -> 18028 bytes
+ .../bootstrap/dist/js/bootstrap.min.js             |     7 +
+ .../bower_components/flot-axislabels/.bower.json   |    14 +
+ .../bower_components/flot-axislabels/README.md     |   101 +
+ .../flot-axislabels/jquery.flot.axislabels.js      |   466 +
+ .../bower_components/flot.tooltip/.bower.json      |    24 +
+ .../bower_components/flot.tooltip/bower.json       |    13 +
+ .../flot.tooltip/js/excanvas.min.js                |     1 +
+ .../flot.tooltip/js/jquery.flot.js                 |  3168 +++
+ .../flot.tooltip/js/jquery.flot.tooltip.js         |   490 +
+ .../flot.tooltip/js/jquery.flot.tooltip.min.js     |    12 +
+ .../flot.tooltip/js/jquery.flot.tooltip.source.js  |   479 +
+ .../bower_components/flot/.bower.json              |    19 +
+ .../bower_components/flot/.travis.yml              |     3 +
+ .../sbadmin2-1.0.7/bower_components/flot/API.md    |  1498 ++
+ .../bower_components/flot/CONTRIBUTING.md          |    98 +
+ .../sbadmin2-1.0.7/bower_components/flot/FAQ.md    |    75 +
+ .../sbadmin2-1.0.7/bower_components/flot/Makefile  |    12 +
+ .../sbadmin2-1.0.7/bower_components/flot/NEWS.md   |  1026 +
+ .../bower_components/flot/PLUGINS.md               |   143 +
+ .../sbadmin2-1.0.7/bower_components/flot/README.md |   110 +
+ .../bower_components/flot/component.json           |     8 +
+ .../bower_components/flot/excanvas.js              |  1428 ++
+ .../bower_components/flot/excanvas.min.js          |     1 +
+ .../bower_components/flot/flot.jquery.json         |    27 +
+ .../bower_components/flot/jquery.colorhelpers.js   |   180 +
+ .../bower_components/flot/jquery.flot.canvas.js    |   345 +
+ .../flot/jquery.flot.categories.js                 |   190 +
+ .../bower_components/flot/jquery.flot.crosshair.js |   176 +
+ .../bower_components/flot/jquery.flot.errorbars.js |   353 +
+ .../flot/jquery.flot.fillbetween.js                |   226 +
+ .../bower_components/flot/jquery.flot.image.js     |   241 +
+ .../bower_components/flot/jquery.flot.js           |  3168 +++
+ .../bower_components/flot/jquery.flot.navigate.js  |   346 +
+ .../bower_components/flot/jquery.flot.pie.js       |   820 +
+ .../bower_components/flot/jquery.flot.resize.js    |    59 +
+ .../bower_components/flot/jquery.flot.selection.js |   360 +
+ .../bower_components/flot/jquery.flot.stack.js     |   188 +
+ .../bower_components/flot/jquery.flot.symbol.js    |    71 +
+ .../bower_components/flot/jquery.flot.threshold.js |   142 +
+ .../bower_components/flot/jquery.flot.time.js      |   432 +
+ .../bower_components/flot/package.json             |    11 +
+ .../bower_components/font-awesome/.bower.json      |    36 +
+ .../bower_components/font-awesome/.npmignore       |    42 +
+ .../bower_components/font-awesome/bower.json       |    23 +
+ .../font-awesome/css/font-awesome.css              |  1672 ++
+ .../font-awesome/css/font-awesome.min.css          |     4 +
+ .../font-awesome/fonts/FontAwesome.otf             |   Bin 0 -> 85908 bytes
+ .../font-awesome/fonts/fontawesome-webfont.eot     |   Bin 0 -> 56006 bytes
+ .../font-awesome/fonts/fontawesome-webfont.svg     |   520 +
+ .../font-awesome/fonts/fontawesome-webfont.ttf     |   Bin 0 -> 112160 bytes
+ .../font-awesome/fonts/fontawesome-webfont.woff    |   Bin 0 -> 65452 bytes
+ .../font-awesome/less/bordered-pulled.less         |    16 +
+ .../bower_components/font-awesome/less/core.less   |    11 +
+ .../bower_components/font-awesome/less/extras.less |     2 +
+ .../font-awesome/less/fixed-width.less             |     6 +
+ .../font-awesome/less/font-awesome.less            |    17 +
+ .../bower_components/font-awesome/less/icons.less  |   552 +
+ .../bower_components/font-awesome/less/larger.less |    13 +
+ .../bower_components/font-awesome/less/list.less   |    19 +
+ .../bower_components/font-awesome/less/mixins.less |    25 +
+ .../bower_components/font-awesome/less/path.less   |    14 +
+ .../font-awesome/less/rotated-flipped.less         |    20 +
+ .../font-awesome/less/spinning.less                |    29 +
+ .../font-awesome/less/stacked.less                 |    20 +
+ .../font-awesome/less/variables.less               |   561 +
+ .../font-awesome/scss/_bordered-pulled.scss        |    16 +
+ .../bower_components/font-awesome/scss/_core.scss  |    11 +
+ .../font-awesome/scss/_extras.scss                 |    44 +
+ .../font-awesome/scss/_fixed-width.scss            |     6 +
+ .../bower_components/font-awesome/scss/_icons.scss |   552 +
+ .../font-awesome/scss/_larger.scss                 |    13 +
+ .../bower_components/font-awesome/scss/_list.scss  |    19 +
+ .../font-awesome/scss/_mixins.scss                 |    25 +
+ .../bower_components/font-awesome/scss/_path.scss  |    14 +
+ .../font-awesome/scss/_rotated-flipped.scss        |    20 +
+ .../font-awesome/scss/_spinning.scss               |    29 +
+ .../font-awesome/scss/_stacked.scss                |    20 +
+ .../font-awesome/scss/_variables.scss              |   561 +
+ .../font-awesome/scss/font-awesome.scss            |    17 +
+ .../bower_components/jquery/.bower.json            |    37 +
+ .../bower_components/jquery/bower.json             |    27 +
+ .../bower_components/jquery/dist/jquery.js         | 10364 +++++++++
+ .../bower_components/jquery/dist/jquery.min.js     |     2 +
+ .../bower_components/jquery/dist/jquery.min.map    |     1 +
+ .../bower_components/metisMenu/.bower.json         |    45 +
+ .../bower_components/metisMenu/README.md           |   113 +
+ .../metisMenu/dist/metisMenu.min.css               |    10 +
+ .../metisMenu/dist/metisMenu.min.js                |     9 +
+ .../report/sbadmin2-1.0.7/dist/css/sb-admin-2.css  |   431 +
+ .../report/sbadmin2-1.0.7/dist/js/sb-admin-2.js    |    36 +
+ .../spike/report/sbadmin2-1.0.7/less/mixins.less   |     1 +
+ .../report/sbadmin2-1.0.7/less/sb-admin-2.less     |   366 +
+ .../report/sbadmin2-1.0.7/less/variables.less      |    14 +
+ results/spike/report/statistics.json               |   146 +
+ results/spike/resource.csv                         |   125 +
+ results/spike/run-info.txt                         |   Bin 0 -> 144 bytes
+ results/spike/spike.jtl                            | 22755 +++++++++++++++++++
+ results/spike/sut.err.log                          |     0
+ results/spike/sut.out.log                          |     3 +
+ 136 files changed, 63125 insertions(+)
+
+commit fbb69b7ad3e40c93daef13f0feacc897e1ea29a6
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:11:16 +0700
+
+    test(stress): add raw .jtl, HTML report, resource.csv and analysis for the stress run
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ results/stress/analysis.json                       |    683 +
+ results/stress/analysis.md                         |     90 +
+ results/stress/jmeter.console.txt                  |    Bin 0 -> 9190 bytes
+ results/stress/jmeter.log                          |   3135 +
+ results/stress/report/content/css/dashboard.css    |     48 +
+ .../stress/report/content/css/jquery-ui.min.css    |      7 +
+ .../report/content/css/jquery-ui.structure.min.css |      5 +
+ .../report/content/css/jquery-ui.theme.min.css     |      5 +
+ results/stress/report/content/css/legends.css      |     61 +
+ results/stress/report/content/css/theme.blue.css   |    233 +
+ results/stress/report/content/js/curvedLines.js    |    483 +
+ results/stress/report/content/js/customGraph.js    |     50 +
+ .../stress/report/content/js/dashboard-commons.js  |    462 +
+ results/stress/report/content/js/dashboard.js      |    235 +
+ results/stress/report/content/js/graph.js          |   1416 +
+ results/stress/report/content/js/hashtable.js      |    402 +
+ results/stress/report/content/js/jquery-ui.min.js  |     13 +
+ results/stress/report/content/js/jquery.cookie.js  |    117 +
+ .../stress/report/content/js/jquery.flot.stack.js  |     83 +
+ .../content/js/jquery.numberformatter-1.2.3.min.js |      1 +
+ .../report/content/js/jquery.tablesorter.min.js    |      2 +
+ .../stress/report/content/pages/CustomsGraphs.html |    176 +
+ results/stress/report/content/pages/OverTime.html  |    512 +
+ .../stress/report/content/pages/ResponseTimes.html |    373 +
+ .../stress/report/content/pages/Throughput.html    |    463 +
+ .../stress/report/content/pages/icon-apache.png    |    Bin 0 -> 4944 bytes
+ results/stress/report/index.html                   |    203 +
+ results/stress/report/sbadmin2-1.0.7/README.md     |     27 +
+ results/stress/report/sbadmin2-1.0.7/bower.json    |     39 +
+ .../bower_components/bootstrap/.bower.json         |     48 +
+ .../bower_components/bootstrap/README.md           |    134 +
+ .../bootstrap/dist/css/bootstrap.min.css           |      6 +
+ .../dist/fonts/glyphicons-halflings-regular.eot    |    Bin 0 -> 20127 bytes
+ .../dist/fonts/glyphicons-halflings-regular.svg    |    288 +
+ .../dist/fonts/glyphicons-halflings-regular.ttf    |    Bin 0 -> 45404 bytes
+ .../dist/fonts/glyphicons-halflings-regular.woff   |    Bin 0 -> 23424 bytes
+ .../dist/fonts/glyphicons-halflings-regular.woff2  |    Bin 0 -> 18028 bytes
+ .../bootstrap/dist/js/bootstrap.min.js             |      7 +
+ .../bower_components/flot-axislabels/.bower.json   |     14 +
+ .../bower_components/flot-axislabels/README.md     |    101 +
+ .../flot-axislabels/jquery.flot.axislabels.js      |    466 +
+ .../bower_components/flot.tooltip/.bower.json      |     24 +
+ .../bower_components/flot.tooltip/bower.json       |     13 +
+ .../flot.tooltip/js/excanvas.min.js                |      1 +
+ .../flot.tooltip/js/jquery.flot.js                 |   3168 +
+ .../flot.tooltip/js/jquery.flot.tooltip.js         |    490 +
+ .../flot.tooltip/js/jquery.flot.tooltip.min.js     |     12 +
+ .../flot.tooltip/js/jquery.flot.tooltip.source.js  |    479 +
+ .../bower_components/flot/.bower.json              |     19 +
+ .../bower_components/flot/.travis.yml              |      3 +
+ .../sbadmin2-1.0.7/bower_components/flot/API.md    |   1498 +
+ .../bower_components/flot/CONTRIBUTING.md          |     98 +
+ .../sbadmin2-1.0.7/bower_components/flot/FAQ.md    |     75 +
+ .../sbadmin2-1.0.7/bower_components/flot/Makefile  |     12 +
+ .../sbadmin2-1.0.7/bower_components/flot/NEWS.md   |   1026 +
+ .../bower_components/flot/PLUGINS.md               |    143 +
+ .../sbadmin2-1.0.7/bower_components/flot/README.md |    110 +
+ .../bower_components/flot/component.json           |      8 +
+ .../bower_components/flot/excanvas.js              |   1428 +
+ .../bower_components/flot/excanvas.min.js          |      1 +
+ .../bower_components/flot/flot.jquery.json         |     27 +
+ .../bower_components/flot/jquery.colorhelpers.js   |    180 +
+ .../bower_components/flot/jquery.flot.canvas.js    |    345 +
+ .../flot/jquery.flot.categories.js                 |    190 +
+ .../bower_components/flot/jquery.flot.crosshair.js |    176 +
+ .../bower_components/flot/jquery.flot.errorbars.js |    353 +
+ .../flot/jquery.flot.fillbetween.js                |    226 +
+ .../bower_components/flot/jquery.flot.image.js     |    241 +
+ .../bower_components/flot/jquery.flot.js           |   3168 +
+ .../bower_components/flot/jquery.flot.navigate.js  |    346 +
+ .../bower_components/flot/jquery.flot.pie.js       |    820 +
+ .../bower_components/flot/jquery.flot.resize.js    |     59 +
+ .../bower_components/flot/jquery.flot.selection.js |    360 +
+ .../bower_components/flot/jquery.flot.stack.js     |    188 +
+ .../bower_components/flot/jquery.flot.symbol.js    |     71 +
+ .../bower_components/flot/jquery.flot.threshold.js |    142 +
+ .../bower_components/flot/jquery.flot.time.js      |    432 +
+ .../bower_components/flot/package.json             |     11 +
+ .../bower_components/font-awesome/.bower.json      |     36 +
+ .../bower_components/font-awesome/.npmignore       |     42 +
+ .../bower_components/font-awesome/bower.json       |     23 +
+ .../font-awesome/css/font-awesome.css              |   1672 +
+ .../font-awesome/css/font-awesome.min.css          |      4 +
+ .../font-awesome/fonts/FontAwesome.otf             |    Bin 0 -> 85908 bytes
+ .../font-awesome/fonts/fontawesome-webfont.eot     |    Bin 0 -> 56006 bytes
+ .../font-awesome/fonts/fontawesome-webfont.svg     |    520 +
+ .../font-awesome/fonts/fontawesome-webfont.ttf     |    Bin 0 -> 112160 bytes
+ .../font-awesome/fonts/fontawesome-webfont.woff    |    Bin 0 -> 65452 bytes
+ .../font-awesome/less/bordered-pulled.less         |     16 +
+ .../bower_components/font-awesome/less/core.less   |     11 +
+ .../bower_components/font-awesome/less/extras.less |      2 +
+ .../font-awesome/less/fixed-width.less             |      6 +
+ .../font-awesome/less/font-awesome.less            |     17 +
+ .../bower_components/font-awesome/less/icons.less  |    552 +
+ .../bower_components/font-awesome/less/larger.less |     13 +
+ .../bower_components/font-awesome/less/list.less   |     19 +
+ .../bower_components/font-awesome/less/mixins.less |     25 +
+ .../bower_components/font-awesome/less/path.less   |     14 +
+ .../font-awesome/less/rotated-flipped.less         |     20 +
+ .../font-awesome/less/spinning.less                |     29 +
+ .../font-awesome/less/stacked.less                 |     20 +
+ .../font-awesome/less/variables.less               |    561 +
+ .../font-awesome/scss/_bordered-pulled.scss        |     16 +
+ .../bower_components/font-awesome/scss/_core.scss  |     11 +
+ .../font-awesome/scss/_extras.scss                 |     44 +
+ .../font-awesome/scss/_fixed-width.scss            |      6 +
+ .../bower_components/font-awesome/scss/_icons.scss |    552 +
+ .../font-awesome/scss/_larger.scss                 |     13 +
+ .../bower_components/font-awesome/scss/_list.scss  |     19 +
+ .../font-awesome/scss/_mixins.scss                 |     25 +
+ .../bower_components/font-awesome/scss/_path.scss  |     14 +
+ .../font-awesome/scss/_rotated-flipped.scss        |     20 +
+ .../font-awesome/scss/_spinning.scss               |     29 +
+ .../font-awesome/scss/_stacked.scss                |     20 +
+ .../font-awesome/scss/_variables.scss              |    561 +
+ .../font-awesome/scss/font-awesome.scss            |     17 +
+ .../bower_components/jquery/.bower.json            |     37 +
+ .../bower_components/jquery/bower.json             |     27 +
+ .../bower_components/jquery/dist/jquery.js         |  10364 +
+ .../bower_components/jquery/dist/jquery.min.js     |      2 +
+ .../bower_components/jquery/dist/jquery.min.map    |      1 +
+ .../bower_components/metisMenu/.bower.json         |     45 +
+ .../bower_components/metisMenu/README.md           |    113 +
+ .../metisMenu/dist/metisMenu.min.css               |     10 +
+ .../metisMenu/dist/metisMenu.min.js                |      9 +
+ .../report/sbadmin2-1.0.7/dist/css/sb-admin-2.css  |    431 +
+ .../report/sbadmin2-1.0.7/dist/js/sb-admin-2.js    |     36 +
+ .../stress/report/sbadmin2-1.0.7/less/mixins.less  |      1 +
+ .../report/sbadmin2-1.0.7/less/sb-admin-2.less     |    366 +
+ .../report/sbadmin2-1.0.7/less/variables.less      |     14 +
+ results/stress/report/statistics.json              |    146 +
+ results/stress/resource.csv                        |    250 +
+ results/stress/run-info.txt                        |    Bin 0 -> 144 bytes
+ results/stress/stress.jtl                          | 467803 ++++++++++++++++++
+ results/stress/sut.err.log                         |      0
+ results/stress/sut.out.log                         |      3 +
+ 136 files changed, 510938 insertions(+)
+
+commit ab2e73c61b460dfb5c5463f832a267a786403d44
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:11:14 +0700
+
+    test(load): add raw .jtl, HTML report, resource.csv and analysis for the load run
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ results/load/analysis.json                         |   423 +
+ results/load/analysis.md                           |    65 +
+ results/load/jmeter.console.txt                    |   Bin 0 -> 6442 bytes
+ results/load/jmeter.log                            |   291 +
+ results/load/load.jtl                              | 14498 +++++++++++++++++++
+ results/load/report/content/css/dashboard.css      |    48 +
+ results/load/report/content/css/jquery-ui.min.css  |     7 +
+ .../report/content/css/jquery-ui.structure.min.css |     5 +
+ .../report/content/css/jquery-ui.theme.min.css     |     5 +
+ results/load/report/content/css/legends.css        |    61 +
+ results/load/report/content/css/theme.blue.css     |   233 +
+ results/load/report/content/js/curvedLines.js      |   483 +
+ results/load/report/content/js/customGraph.js      |    50 +
+ .../load/report/content/js/dashboard-commons.js    |   462 +
+ results/load/report/content/js/dashboard.js        |   235 +
+ results/load/report/content/js/graph.js            |  1416 ++
+ results/load/report/content/js/hashtable.js        |   402 +
+ results/load/report/content/js/jquery-ui.min.js    |    13 +
+ results/load/report/content/js/jquery.cookie.js    |   117 +
+ .../load/report/content/js/jquery.flot.stack.js    |    83 +
+ .../content/js/jquery.numberformatter-1.2.3.min.js |     1 +
+ .../report/content/js/jquery.tablesorter.min.js    |     2 +
+ .../load/report/content/pages/CustomsGraphs.html   |   176 +
+ results/load/report/content/pages/OverTime.html    |   512 +
+ .../load/report/content/pages/ResponseTimes.html   |   373 +
+ results/load/report/content/pages/Throughput.html  |   463 +
+ results/load/report/content/pages/icon-apache.png  |   Bin 0 -> 4944 bytes
+ results/load/report/index.html                     |   203 +
+ results/load/report/sbadmin2-1.0.7/README.md       |    27 +
+ results/load/report/sbadmin2-1.0.7/bower.json      |    39 +
+ .../bower_components/bootstrap/.bower.json         |    48 +
+ .../bower_components/bootstrap/README.md           |   134 +
+ .../bootstrap/dist/css/bootstrap.min.css           |     6 +
+ .../dist/fonts/glyphicons-halflings-regular.eot    |   Bin 0 -> 20127 bytes
+ .../dist/fonts/glyphicons-halflings-regular.svg    |   288 +
+ .../dist/fonts/glyphicons-halflings-regular.ttf    |   Bin 0 -> 45404 bytes
+ .../dist/fonts/glyphicons-halflings-regular.woff   |   Bin 0 -> 23424 bytes
+ .../dist/fonts/glyphicons-halflings-regular.woff2  |   Bin 0 -> 18028 bytes
+ .../bootstrap/dist/js/bootstrap.min.js             |     7 +
+ .../bower_components/flot-axislabels/.bower.json   |    14 +
+ .../bower_components/flot-axislabels/README.md     |   101 +
+ .../flot-axislabels/jquery.flot.axislabels.js      |   466 +
+ .../bower_components/flot.tooltip/.bower.json      |    24 +
+ .../bower_components/flot.tooltip/bower.json       |    13 +
+ .../flot.tooltip/js/excanvas.min.js                |     1 +
+ .../flot.tooltip/js/jquery.flot.js                 |  3168 ++++
+ .../flot.tooltip/js/jquery.flot.tooltip.js         |   490 +
+ .../flot.tooltip/js/jquery.flot.tooltip.min.js     |    12 +
+ .../flot.tooltip/js/jquery.flot.tooltip.source.js  |   479 +
+ .../bower_components/flot/.bower.json              |    19 +
+ .../bower_components/flot/.travis.yml              |     3 +
+ .../sbadmin2-1.0.7/bower_components/flot/API.md    |  1498 ++
+ .../bower_components/flot/CONTRIBUTING.md          |    98 +
+ .../sbadmin2-1.0.7/bower_components/flot/FAQ.md    |    75 +
+ .../sbadmin2-1.0.7/bower_components/flot/Makefile  |    12 +
+ .../sbadmin2-1.0.7/bower_components/flot/NEWS.md   |  1026 ++
+ .../bower_components/flot/PLUGINS.md               |   143 +
+ .../sbadmin2-1.0.7/bower_components/flot/README.md |   110 +
+ .../bower_components/flot/component.json           |     8 +
+ .../bower_components/flot/excanvas.js              |  1428 ++
+ .../bower_components/flot/excanvas.min.js          |     1 +
+ .../bower_components/flot/flot.jquery.json         |    27 +
+ .../bower_components/flot/jquery.colorhelpers.js   |   180 +
+ .../bower_components/flot/jquery.flot.canvas.js    |   345 +
+ .../flot/jquery.flot.categories.js                 |   190 +
+ .../bower_components/flot/jquery.flot.crosshair.js |   176 +
+ .../bower_components/flot/jquery.flot.errorbars.js |   353 +
+ .../flot/jquery.flot.fillbetween.js                |   226 +
+ .../bower_components/flot/jquery.flot.image.js     |   241 +
+ .../bower_components/flot/jquery.flot.js           |  3168 ++++
+ .../bower_components/flot/jquery.flot.navigate.js  |   346 +
+ .../bower_components/flot/jquery.flot.pie.js       |   820 ++
+ .../bower_components/flot/jquery.flot.resize.js    |    59 +
+ .../bower_components/flot/jquery.flot.selection.js |   360 +
+ .../bower_components/flot/jquery.flot.stack.js     |   188 +
+ .../bower_components/flot/jquery.flot.symbol.js    |    71 +
+ .../bower_components/flot/jquery.flot.threshold.js |   142 +
+ .../bower_components/flot/jquery.flot.time.js      |   432 +
+ .../bower_components/flot/package.json             |    11 +
+ .../bower_components/font-awesome/.bower.json      |    36 +
+ .../bower_components/font-awesome/.npmignore       |    42 +
+ .../bower_components/font-awesome/bower.json       |    23 +
+ .../font-awesome/css/font-awesome.css              |  1672 +++
+ .../font-awesome/css/font-awesome.min.css          |     4 +
+ .../font-awesome/fonts/FontAwesome.otf             |   Bin 0 -> 85908 bytes
+ .../font-awesome/fonts/fontawesome-webfont.eot     |   Bin 0 -> 56006 bytes
+ .../font-awesome/fonts/fontawesome-webfont.svg     |   520 +
+ .../font-awesome/fonts/fontawesome-webfont.ttf     |   Bin 0 -> 112160 bytes
+ .../font-awesome/fonts/fontawesome-webfont.woff    |   Bin 0 -> 65452 bytes
+ .../font-awesome/less/bordered-pulled.less         |    16 +
+ .../bower_components/font-awesome/less/core.less   |    11 +
+ .../bower_components/font-awesome/less/extras.less |     2 +
+ .../font-awesome/less/fixed-width.less             |     6 +
+ .../font-awesome/less/font-awesome.less            |    17 +
+ .../bower_components/font-awesome/less/icons.less  |   552 +
+ .../bower_components/font-awesome/less/larger.less |    13 +
+ .../bower_components/font-awesome/less/list.less   |    19 +
+ .../bower_components/font-awesome/less/mixins.less |    25 +
+ .../bower_components/font-awesome/less/path.less   |    14 +
+ .../font-awesome/less/rotated-flipped.less         |    20 +
+ .../font-awesome/less/spinning.less                |    29 +
+ .../font-awesome/less/stacked.less                 |    20 +
+ .../font-awesome/less/variables.less               |   561 +
+ .../font-awesome/scss/_bordered-pulled.scss        |    16 +
+ .../bower_components/font-awesome/scss/_core.scss  |    11 +
+ .../font-awesome/scss/_extras.scss                 |    44 +
+ .../font-awesome/scss/_fixed-width.scss            |     6 +
+ .../bower_components/font-awesome/scss/_icons.scss |   552 +
+ .../font-awesome/scss/_larger.scss                 |    13 +
+ .../bower_components/font-awesome/scss/_list.scss  |    19 +
+ .../font-awesome/scss/_mixins.scss                 |    25 +
+ .../bower_components/font-awesome/scss/_path.scss  |    14 +
+ .../font-awesome/scss/_rotated-flipped.scss        |    20 +
+ .../font-awesome/scss/_spinning.scss               |    29 +
+ .../font-awesome/scss/_stacked.scss                |    20 +
+ .../font-awesome/scss/_variables.scss              |   561 +
+ .../font-awesome/scss/font-awesome.scss            |    17 +
+ .../bower_components/jquery/.bower.json            |    37 +
+ .../bower_components/jquery/bower.json             |    27 +
+ .../bower_components/jquery/dist/jquery.js         | 10364 +++++++++++++
+ .../bower_components/jquery/dist/jquery.min.js     |     2 +
+ .../bower_components/jquery/dist/jquery.min.map    |     1 +
+ .../bower_components/metisMenu/.bower.json         |    45 +
+ .../bower_components/metisMenu/README.md           |   113 +
+ .../metisMenu/dist/metisMenu.min.css               |    10 +
+ .../metisMenu/dist/metisMenu.min.js                |     9 +
+ .../report/sbadmin2-1.0.7/dist/css/sb-admin-2.css  |   431 +
+ .../report/sbadmin2-1.0.7/dist/js/sb-admin-2.js    |    36 +
+ .../load/report/sbadmin2-1.0.7/less/mixins.less    |     1 +
+ .../report/sbadmin2-1.0.7/less/sb-admin-2.less     |   366 +
+ .../load/report/sbadmin2-1.0.7/less/variables.less |    14 +
+ results/load/report/statistics.json                |   146 +
+ results/load/resource.csv                          |   154 +
+ results/load/run-info.txt                          |   Bin 0 -> 144 bytes
+ results/load/sut.err.log                           |     0
+ results/load/sut.out.log                           |     3 +
+ 136 files changed, 54408 insertions(+)
+
+commit 3303b38cfa834b110e45d5ed5559288390f15c19
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:11:13 +0700
+
+    docs(evidence): add live JMeter + Task Manager screenshots and node resource charts
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ evidence/screenshots/endurance_resources.png | Bin 0 -> 119863 bytes
+ evidence/screenshots/load_live1.png          | Bin 0 -> 592632 bytes
+ evidence/screenshots/load_live2.png          | Bin 0 -> 603540 bytes
+ evidence/screenshots/load_resources.png      | Bin 0 -> 86875 bytes
+ evidence/screenshots/spike_live1.png         | Bin 0 -> 589736 bytes
+ evidence/screenshots/spike_live2.png         | Bin 0 -> 599239 bytes
+ evidence/screenshots/spike_live3.png         | Bin 0 -> 610628 bytes
+ evidence/screenshots/spike_resources.png     | Bin 0 -> 82047 bytes
+ evidence/screenshots/stress_live1.png        | Bin 0 -> 593233 bytes
+ evidence/screenshots/stress_live2.png        | Bin 0 -> 607358 bytes
+ evidence/screenshots/stress_live3.png        | Bin 0 -> 620518 bytes
+ evidence/screenshots/stress_resources.png    | Bin 0 -> 101385 bytes
+ 12 files changed, 0 insertions(+), 0 deletions(-)
+
+commit cd9f2e94a29044f7d96ca0311bc412fe53cff0c7
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:11:13 +0700
+
+    chore(scripts): add run/monitor/screenshot scripts, hardware table and lockout reset steps
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ .gitignore                   |  2 ++
+ docs/hardware.md             | 26 +++++++++++++++++++-------
+ docs/lockout-reset.md        | 14 +++++++++++++-
+ docs/run-commands.md         | 16 ++++++++++++++++
+ scripts/arrange_and_shot.ps1 | 22 ++++++++++++++++++++++
+ scripts/plot_resource.py     | 27 +++++++++++++++++++++++++++
+ scripts/run_all.ps1          |  8 ++++++++
+ scripts/run_all_evidence.ps1 | 27 +++++++++++++++++++++++++++
+ scripts/run_scenario.ps1     | 25 +++++++++++++++++++++++++
+ 9 files changed, 159 insertions(+), 8 deletions(-)
+
+commit 62aaeb6d85606954744fbebd1f18e0f819fe535e
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:11:12 +0700
+
+    test(load): expand users.csv to 1000 rows and make Load plan seed users in setUp group
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ data/users.csv                       | 1102 ++++++++++++++++++++++++++++++----
+ testplans/23120034_Load_20261130.jmx |    2 +-
+ 2 files changed, 1002 insertions(+), 102 deletions(-)
+
+commit 6c555a16314ffb3906222f873ff0cc898f01a8b2
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-12-01 23:11:12 +0700
+
+    test(stress,spike): add Stress and Spike plans generated from the Load workflow
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ testplans/23120034_Spike_20261130.jmx  |  1 +
+ testplans/23120034_Stress_20261130.jmx |  1 +
+ tools_gen_plans.py                     | 52 ++++++++++++++++++++++++++++++++++
+ 3 files changed, 54 insertions(+)
+
+commit fab1aa2b422de5d9f131a8495a9dfe6bd99bd9cd
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-11-30 00:37:08 +0700
+
+    docs(audit): log AI interactions so far and update report section 3
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ REPORT.md                   | 10 +++++++
+ ai-audit/AI_AUDIT_REPORT.md | 64 ++++++++++++++++++++++++++++++++++++++++-----
+ 2 files changed, 68 insertions(+), 6 deletions(-)
+
+commit 2bd91a0658ed738520ae39e4796d72132fd072d0
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-11-30 00:36:44 +0700
+
+    docs(audit): log AI interactions so far and update report section 3
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ .claude/skills/eshop-perf-testing/SKILL.md         |  96 +++++++
+ .../eshop-perf-testing/scripts/analyze_jtl.py      | 297 +++++++++++++++++++++
+ 2 files changed, 393 insertions(+)
+
+commit 99ca7d38630de91f7e915298dc0b22a3329cc4fc
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-11-30 00:30:05 +0700
+
+    test(load): add Load test plan and CSV data
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ data/coupons.csv                     |   4 +-
+ data/products.csv                    |   7 ++-
+ data/users.csv                       | 102 ++++++++++++++++++++++++++++++++++-
+ testplans/.gitkeep                   |   0
+ testplans/23120034_Load_20261130.jmx |   1 +
+ 5 files changed, 111 insertions(+), 3 deletions(-)
+
+commit 5f7092ba8db2a8a2fbb54b5633b66cc29fddcc8d
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-11-30 00:21:53 +0700
+
+    feat(skill): add eshop-perf-testing skill and analyze_jtl.py
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+ skill/eshop-perf-testing/SKILL.md               |  96 ++++++++
+ skill/eshop-perf-testing/scripts/analyze_jtl.py | 297 ++++++++++++++++++++++++
+ 2 files changed, 393 insertions(+)
+
+commit fa875bc7a87148998d0469a52931045260e4d945
+Author: UngDuong125 <145776974+UngDuong125@users.noreply.github.com>
+Date:   2026-11-30 00:16:48 +0700
+
+    chore: scaffold HW05 performance testing repo
+    
+    Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+ .gitignore                  |  3 +++
+ README.md                   | 21 +++++++++++++++++++++
+ REPORT.md                   | 17 +++++++++++++++++
+ ai-audit/AI_AUDIT_REPORT.md |  8 ++++++++
+ ai-audit/AI_CRITIQUE.md     |  3 +++
+ data/coupons.csv            |  1 +
+ data/products.csv           |  1 +
+ data/users.csv              |  1 +
+ docs/continuous-perf.md     |  3 +++
+ docs/hardware.md            |  7 +++++++
+ docs/lockout-reset.md       |  3 +++
+ testplans/.gitkeep          |  0
+ testplans/NAMING.txt        |  1 +
+ 13 files changed, 69 insertions(+)
