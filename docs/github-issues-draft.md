@@ -6,7 +6,7 @@ Existing issues #1–#11 (from HW04) use the title format `[FR-xx][BUG-nn] …`.
 
 Not filed on purpose: the percent-coupon bug (`SAVE10` gives a negative discount). It already exists as **#5 `[FR-09][BUG-05]`**. Suggested action: add the comment at the end instead of a duplicate issue.
 
-Screenshots: the assignment asks for screenshots. Paste a screenshot of the terminal output into each issue after it is created (GitHub accepts paste or drag-and-drop into the comment box); I cannot upload images through the API. Suggested screenshot is named in each draft.
+Screenshots: embedded in each issue (branch `issue-evidence` of the fork); local copies in `evidence/issues/`.
 
 ---
 

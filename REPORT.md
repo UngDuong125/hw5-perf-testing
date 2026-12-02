@@ -125,7 +125,7 @@ Threshold numbers for this laptop:
 
 ## 8. Bugs / performance issues
 
-Findings from the SUT source and the runs. B1–B6 were **reproduced on 2026-12-02** with `curl` on a fresh copy of the SUT (real output in `docs/github-issues-draft.md`). B2 already exists as issue #5 in the repository (HW04). Issues were filed on 2026-12-02 in https://github.com/UngDuong125/eshop-sut/issues (#12–#17, plus a comment on the existing #5). Screenshots are attached to each issue by the student.
+Findings from the SUT source and the runs. B1–B6 were **reproduced on 2026-12-02** with `curl` on a fresh copy of the SUT (real output in `docs/github-issues-draft.md`). B2 already exists as issue #5 in the repository (HW04). Issues were filed on 2026-12-02 in https://github.com/UngDuong125/eshop-sut/issues (#12–#17, plus a comment on the existing #5). Screenshots (terminal captures taken 2026-12-02 on a clean copy of the SUT, port 3100; for #17 the Stress evidence) are embedded in each issue and stored on the `issue-evidence` branch of the fork, not on `main`.
 
 | ID | Type | Description | How found | Issue |
 |---|---|---|---|---|
@@ -194,7 +194,7 @@ Summary: a path filter decides whether a push touches the backend; a 2-minute sm
 - Skill: `.claude/skills/eshop-perf-testing/` (`SKILL.md` + `scripts/analyze_jtl.py`). The same files are mirrored in `skill/eshop-perf-testing/` and must be kept identical.
 - What it covers: reading the SUT context, the pitfalls found in the code (DB reset on start, lockout `+2`, plain-text passwords), CSV data design, plan parameters per scenario, non-GUI execution, analysis with SLA and baseline regression checks, feasible-vs-hallucinated classification of optimisations.
 - Known limits: default thread counts are generic and were too low for this laptop (finding 2); `analyze_jtl.py` was first tested on synthetic data and later on the four real runs, which is how finding 5 was noticed.
-- Demo video script: [`docs/demo-script.md`](docs/demo-script.md). Video links: **TODO** (added after recording).
+- Demo video script: [`docs/demo-script.md`](docs/demo-script.md). Demo video (unlisted YouTube): https://youtu.be/Lu0KoKPWOS0 · Repo: https://github.com/UngDuong125/eshop-sut
 
 ## 12. AI Critique (200–300 words)
 
